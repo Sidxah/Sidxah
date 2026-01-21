@@ -64,7 +64,6 @@ Investigating the effect of fine-grained textual descriptions on CLIP-like multi
 | 🥉 **Top 3 / 400+** | Hi! Paris Hackathon 2025 — PISA Education Challenge (Polytechnique × HEC) |
 | 💼 **AI Research Engineer** | PyxiScience (Station F) — Under Jacques Lévy Véhel (ex-INRIA Research Director) |
 | 🎓 **Top 7** | Across all Math & CS programs at Sorbonne Paris Nord (L3) |
-| 📊 **20.75/20** | Mathematics for Data Science (Paris-Saclay) |
 
 ---
 
