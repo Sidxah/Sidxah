@@ -2,7 +2,7 @@
 
 ## Sid Ahmed Bouamama
 
-**M1 in Quantum & Distributed Computer Science · Université Paris-Saclay**
+**M2 in Quantum & Distributed Computer Science · Université Paris-Saclay**
 
 **Vision-Language Models · Self-Supervised Learning · Quantum ML**
 
